@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cat mood</title>
+    <link rel="stylesheet" href="style.css">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+<div class="bg-background text-center">
+    <div>
+        <img src="https://d2clawv67efefq.cloudfront.net/ccbp-dynamic-webapps/bulb-go-on-img.png" alt="Bulb" id="BulbImage" class="bulb-image">
+    </div>
+    <div>
+        <img src=" https://d2clawv67efefq.cloudfront.net/ccbp-dynamic-webapps/cat-img.png" alt="cat" id="CatImage" class="cat-image">      
+    </div>
+    <div class="container-card">
+        <div class="switch-container pb-3 pt-3 mb-3 mt-3">
+            <p id="SwitchStatus" class="switch-status">Switch</p>
+            <button id="Switchoff" class="switch-off" onclick="switchoff()">OFF</button>
+            <button id="Switchon" class="switch-on" onclick="switchon()">ON</button>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

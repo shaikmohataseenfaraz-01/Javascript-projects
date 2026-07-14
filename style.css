@@ -1,0 +1,54 @@
+.bg-background{
+    background-color: rgb(9, 9, 9);
+
+}
+.cat-image{
+   width: 300px;
+}
+.bulb-image{
+   width: 150px;
+}
+.container-card{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+.switch-container{
+    background-color: #ccc;
+    border-radius: 15px;
+    padding: 10px;
+    width: 25%;
+}
+.switch-on{
+    background-color: #4CAF50;
+    border-radius: 15px;
+    border: 1px solid #4CAF50;
+    height: 35px;
+    font-size: 18px;
+    font-family: roboto;
+}
+.switch-on:hover{
+    background-color: #4CAF50;
+    color: white;
+    width: 80px;
+}
+.switch-off{
+    background-color: #ced2ce;
+    border-radius: 15px;
+    border: 1px solid rgb(238, 121, 121);
+    height: 35px;
+    font-size: 18px;
+    font-family: roboto;
+
+}
+.switch-off:hover{
+    background-color:rgb(232, 17, 17);
+    color: white;
+    width: 80px;
+
+}
+.switch-status{
+ font-size: 25px;
+ font-family: roboto;
+ font-weight: bold;
+}
