@@ -1,0 +1,78 @@
+body{
+    background-color: #000000;
+
+}
+.heading{
+    color: #fefefe;
+    text-align: center;
+    font-family: roboto;
+    font-size: 4rem;
+    text-shadow: 0px 0px 2px rgb(0, 0, 0);
+}
+.flex-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 100vh;
+    align-items: center;
+}
+.counter-container {
+    background-color: #ffffff;
+    width: 600px;
+    border-radius: 15px;
+    padding: 30px;
+
+}
+.counter-heading {
+    color: #333;
+    font-family: cursive;
+    font-weight: bold;
+
+}   
+
+.counter-value {
+    font-size: 5rem;
+    font-weight: bold;
+}
+.Decrementbutton{
+    border-radius: 5px;
+    border:none;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-right:25px ;
+    padding-left:25px ;
+     background-color: rgb(245, 36, 36);
+     font-family: roboto;
+     font-style: oblique;
+     font-weight: 600;
+     font-size: 20px;
+}
+
+.Resetbutton{
+    border-radius: 5px;
+    border:none;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-right:15px ;
+    padding-left:15px ;
+     background-color: rgb(40, 102, 247);
+     font-family: roboto;
+     font-style: oblique;
+     font-weight: 600;
+     font-size: 20px;
+}
+
+
+.Incrementbutton{
+    border-radius: 5px;
+    border:none;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-right:25px ;
+    padding-left:25px ;
+    background-color: rgb(5, 204, 5);
+     font-family: roboto;
+     font-style: oblique;
+     font-weight: 600;
+     font-size: 20px;
+}
